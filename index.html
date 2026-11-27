@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Header -->
+    <header class="header">
+        <div class="logo">✦ PromptCheck AI</div>
+        <p>Improve your AI prompting skills</p>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <section class="intro">
+            <h1>AI Prompt Quality Checker</h1>
+            <p>
+                Analyze your AI prompts and discover how to make
+                them more effective using five essential components.
+            </p>
+        </section>
+
+        <!-- Two Column Layout -->
+        <div class="main-grid">
+
+            <!-- LEFT SIDE: Prompt Input -->
+            <section class="card input-card">
+
+                <h2>✍ Enter Your Prompt</h2>
+
+                <p class="description">
+                    Paste or type your AI prompt below.
+                </p>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Example: Act as a professional teacher. Explain artificial intelligence to college students using simple language..."
+                ></textarea>
+
+                <div class="button-group">
+
+                    <button id="checkBtn" class="primary-btn">
+                        Check Prompt
+                    </button>
+
+                    <button id="sampleBtn" class="sample-btn">
+                        Load Sample
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear
+                    </button>
+
+                </div>
+
+                <p id="errorMessage" class="error-message"></p>
+
+                <div class="tips">
+                    <h3>💡 Prompt Writing Tip</h3>
+                    <p>
+                        A good AI prompt should clearly explain
+                        the role, task, context, constraints,
+                        and expected output format.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- RIGHT SIDE: Analysis Results -->
+            <section class="card result-card">
+
+                <h2>📊 Analysis Results</h2>
+
+                <p class="description">
+                    Your prompt quality analysis will appear here.
+                </p>
+
+                <!-- Score Display -->
+                <div class="score-section">
+
+                    <div class="score-circle">
+                        <span id="score">0</span>
+                        <small>/ 100</small>
+                    </div>
+
+                    <h3 id="rating">Not Analyzed</h3>
+
+                    <p id="ratingDescription">
+                        Enter a prompt to begin analysis.
+                    </p>
+
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-section">
+
+                    <div class="progress-info">
+                        <span>Prompt Quality Score</span>
+                        <span id="progressText">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar"></div>
+                    </div>
+
+                </div>
+
+                <!-- Component Detection -->
+                <h3 class="component-heading">
+                    Five Essential Components
+                </h3>
+
+                <div class="component-list">
+
+                    <div class="component-item" id="role">
+                        <span class="component-icon">○</span>
+                        <div>
+                            <h4>Role</h4>
+                            <p>Defines who the AI should act as.</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="component-item" id="task">
+                        <span class="component-icon">○</span>
+                        <div>
+                            <h4>Task</h4>
+                            <p>Explains what the AI should do.</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="component-item" id="context">
+                        <span class="component-icon">○</span>
+                        <div>
+                            <h4>Context</h4>
+                            <p>Provides background information.</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="component-item" id="constraints">
+                        <span class="component-icon">○</span>
+                        <div>
+                            <h4>Constraints</h4>
+                            <p>Defines rules and limitations.</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="component-item" id="output">
+                        <span class="component-icon">○</span>
+                        <div>
+                            <h4>Output Format</h4>
+                            <p>Specifies the expected response format.</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                </div>
+
+                <!-- Suggestions -->
+                <div class="suggestions-section">
+
+                    <h3>🚀 Improvement Suggestions</h3>
+
+                    <ul id="suggestions">
+                        <li>Check your prompt to see suggestions.</li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                AI Prompt Quality Checker |
+                Designed for College Students
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- External JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

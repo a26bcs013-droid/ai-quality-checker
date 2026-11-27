@@ -1,0 +1,447 @@
+
+/* ==============================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f6fc;
+    color: #26334a;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+================================= */
+
+.header {
+    background: linear-gradient(135deg, #3448b5, #6978ed);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.header p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================= */
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-size: 32px;
+    color: #293b8e;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #68748a;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ==============================
+   TWO COLUMN LAYOUT
+================================= */
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* ==============================
+   CARDS
+================================= */
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(36, 52, 100, 0.08);
+    border: 1px solid #e9edf5;
+}
+
+.card h2 {
+    color: #3046a5;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #8791a5;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   TEXT AREA
+================================= */
+
+textarea {
+    width: 100%;
+    height: 230px;
+    resize: vertical;
+    border: 2px solid #e1e6f0;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #5268dc;
+    box-shadow: 0 0 0 3px rgba(82,104,220,0.1);
+}
+
+textarea::placeholder {
+    color: #a0aabd;
+}
+
+/* ==============================
+   BUTTONS
+================================= */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+button {
+    border: none;
+    padding: 12px 17px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.primary-btn {
+    background: #455bd4;
+    color: white;
+}
+
+.sample-btn {
+    background: #e8edff;
+    color: #3448a5;
+}
+
+.clear-btn {
+    background: #ffe9e9;
+    color: #d34545;
+}
+
+/* ==============================
+   ERROR MESSAGE
+================================= */
+
+.error-message {
+    color: #d92d36;
+    font-size: 13px;
+    margin-top: 10px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+/* ==============================
+   TIPS SECTION
+================================= */
+
+.tips {
+    background: #f0f4ff;
+    border-left: 4px solid #5268dc;
+    padding: 16px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.tips h3 {
+    color: #3448a5;
+    margin-bottom: 5px;
+}
+
+.tips p {
+    font-size: 13px;
+    color: #64718a;
+}
+
+/* ==============================
+   SCORE SECTION
+================================= */
+
+.score-section {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.score-circle {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: #edf0ff;
+    border: 7px solid #6376e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    color: #3448a5;
+    font-weight: bold;
+}
+
+.score-circle span {
+    font-size: 38px;
+}
+
+.score-circle small {
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.score-section h3 {
+    color: #3448a5;
+    font-size: 22px;
+}
+
+.score-section p {
+    color: #8490a4;
+    font-size: 13px;
+}
+
+/* ==============================
+   PROGRESS BAR
+================================= */
+
+.progress-section {
+    margin: 25px 0;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 13px;
+    background: #e8ebf4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #4caf80, #34c98a);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+/* ==============================
+   COMPONENT LIST
+================================= */
+
+.component-heading {
+    margin: 25px 0 15px;
+    color: #3448a5;
+}
+
+.component-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.component-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    background: #f7f8fc;
+    border: 1px solid #e9edf5;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.component-item h4 {
+    font-size: 14px;
+}
+
+.component-item p {
+    font-size: 11px;
+    color: #8993a5;
+}
+
+.component-icon {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.status {
+    margin-left: auto;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Detected component */
+
+.component-item.detected {
+    background: #edfff4;
+    border-color: #9be5b8;
+}
+
+.component-item.detected .component-icon,
+.component-item.detected .status {
+    color: #159653;
+}
+
+/* Missing component */
+
+.component-item.missing {
+    background: #fff0f0;
+    border-color: #ffb9b9;
+}
+
+.component-item.missing .component-icon,
+.component-item.missing .status {
+    color: #dc3838;
+}
+
+/* ==============================
+   SUGGESTIONS
+================================= */
+
+.suggestions-section {
+    margin-top: 25px;
+    background: #fff9e9;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #f1bd48;
+}
+
+.suggestions-section h3 {
+    color: #987018;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.suggestions-section ul {
+    padding-left: 20px;
+}
+
+.suggestions-section li {
+    font-size: 13px;
+    color: #74613a;
+    margin-bottom: 8px;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    color: #8993a5;
+    font-size: 13px;
+    margin-top: 35px;
+    padding: 20px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h1 {
+        font-size: 27px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .intro h1 {
+        font-size: 23px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    textarea {
+        height: 200px;
+    }
+
+    .component-item {
+        gap: 8px;
+    }
+
+    .component-item p {
+        font-size: 10px;
+    }
+
+}
